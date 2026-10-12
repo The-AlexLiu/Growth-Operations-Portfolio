@@ -104,7 +104,17 @@ JavaScript · Python 静态页面生成 · Cloudflare Workers / Static Assets / 
 
 Worker 负责页面路由、来源校验、请求限流、签名链接和文件流；Container 运行上游 cobalt。部署需要单独执行 Cloudflare 发布流程，GitHub 推送本身不触发上线。Container 运行和网络出站存在用量成本，扩容前需要结合真实请求量与滥用情况判断。
 
-代码仓库目前保持私有。本页公开项目方法、产品截图与验证边界。
+网站后端与部署配置保持私有。本页公开项目方法、产品截图与验证边界；本地下载 Skill 单独公开，见下方入口。
+
+## 可分享的本地下载 Skill
+
+[DownVideo Download Skill](../skills/downvideo-download/README.md) 将链接提取、顺序下载、命名、可选预览图和失败清单整理成可安装的本地工作流。使用 Python 标准库，输出视频文件与 CSV，不覆盖已有文件。
+
+```sh
+npx skills add The-AlexLiu/Growth-Operations-Portfolio --skill downvideo-download
+```
+
+适合保存已获授权的达人素材、内容备份和竞品研究参考。执行时会把作品链接发送到 DownVideo；当前运行验收范围为 Codex 本地任务，其他客户端与真实来源链接需分别验证。详细安装方法、服务依赖和命名字段见 [使用说明](../skills/downvideo-download/README.md)。
 
 ---
 

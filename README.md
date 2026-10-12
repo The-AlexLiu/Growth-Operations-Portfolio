@@ -12,7 +12,7 @@
 | SignalCV 垂直岗位简历优化器 | 0→1 产品 / 转化验证 | 从市场选型、落地页、邮箱漏斗到 $5 支付和 GA4 成交追踪，验证用户是否愿意为更快交付与申请材料付费 | [查看项目](https://github.com/The-AlexLiu/SignalCV-Resume-Evidence-Optimizer) |
 | PickAiHub 免费 AI API 与统一接入工具 | AI 产品 / SEO 获客 / 用户激活 | 把免费模型搜索、供应商申请、个人 BYOK 连接和 OpenAI-compatible 统一 API 整理成完整用户路径 | [项目案例](case-studies/pickaihub.md) · [在线产品](https://pickaihub.com) · [代码仓库](https://github.com/The-AlexLiu/pickaihub) |
 | PickNewAI ChatGPT 订阅导购站 | 落地页 / 中文 SEO / 跨站转化 | 将 Plus / Pro 方案比较、账号状态、购买说明与带 UTM 的商品入口串成可核对的选购路径 | [项目案例](case-studies/picknewai.md) · [在线网站](https://picknewai.com/) |
-| DownVideo 双语视频下载工具 | 0→1 产品 / SEO 工具站 / 下载体验 | 将公开视频解析、中英文搜索入口、失败恢复、浏览器保存和行为追踪组织成可验证的工具产品 | [项目案例](case-studies/downvideo.md) · [在线产品](https://downvideo.top/) |
+| DownVideo 双语视频下载工具 | 0→1 产品 / SEO 工具站 / 下载体验 | 将公开视频解析、中英文搜索入口、失败恢复、浏览器保存和行为追踪组织成可验证的工具产品 | [项目案例](case-studies/downvideo.md) · [在线产品](https://downvideo.top/) · [下载 Skill](skills/downvideo-download/README.md) |
 | AimCodes 多语种准星工具 | 0→1 产品 / SEO 工具站 | 从用户洞察出发，把准星发现、场景预览、互动推荐、多语种 SEO、数据追踪和内容自动化组合成可长期维护的增长产品 | [项目案例](case-studies/aimcodes.md) · [在线产品](https://aimcodes.com) · [代码仓库](https://github.com/The-AlexLiu/aimcodes) |
 | AimCodes 社媒素材渲染器 | 增长素材 / 内容自动化 | 将准星、四语种文案、平台安全区、提示音轨和 MP4/封面导出做成无需剪辑的社媒素材生产工具 | [查看项目](https://github.com/The-AlexLiu/AimCodes-Social-Creative-Renderer) |
 | 内容结构评分系统 | 内容评估 / 广告素材筛选 | 用 Hook、证言、卖点、CTA 等维度统一短视频和广告素材判断标准 | [查看项目](https://github.com/The-AlexLiu/Creative-Content-Scoring-System) |
@@ -24,6 +24,14 @@
 | ContentRadar | 内容研究 / 竞品分析 | 采集公开内容，用于选题研究、评论洞察、竞品内容跟踪和素材方向判断 | [查看项目](https://github.com/The-AlexLiu/ContentRadar) |
 | AI 小红书内容系统 | AI 运营 / 内容自动化 | 将选题、素材采集、封面生成、文案创作和发布准备沉淀为内容生产流程 | [查看项目](https://github.com/The-AlexLiu/AI-XiaoHongShu-Operation-System) |
 | Job Launcher | 流程自动化 / 桌面工具 | 将职位筛选、辅助开聊、已读不回提醒和求职记录沉淀为本地自动化流程 | [查看项目](https://github.com/The-AlexLiu/Job-Launcher) |
+
+## 可安装的 Skill
+
+[DownVideo Download Skill](skills/downvideo-download/README.md)：把指定的公开视频链接保存到本机，按规则命名并输出成功／失败 CSV。依赖 Python 3.10+ 与 DownVideo 服务；当前运行验收范围为 Codex 本地任务。
+
+```sh
+npx skills add The-AlexLiu/Growth-Operations-Portfolio --skill downvideo-download
+```
 
 ## 推荐阅读顺序
 
