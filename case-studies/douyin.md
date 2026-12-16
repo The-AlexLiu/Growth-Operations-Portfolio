@@ -1,55 +1,51 @@
-[← 作品集目录](../README.md)　/　抖音创作
+[← 作品集目录](../README.md)　/　内容策划与制作
 
-# 思浩的抖音作品
+# 抖音内容策划与制作
 
 [**@思浩**](https://www.douyin.com/user/MS4wLjABAAAAtgrdpc-nPZw8nZY5XBCQUh7gTYRNqhPXNjMe0EVcWGjXeVIVBG2l1HmgnjAt8mWn) · 抖音号 71288030820
 
-大学时我在抖音发过求职日记。现在我把平时用 AI 遇到的问题画成动画，偶尔也用代码拍一支短片。
+负责个人账号的选题策划、脚本撰写、动画制作和封面设计。作品以 AI 科普动画和创意短片为主。
 
-## 思浩的 AI 原理课
+## 科普动画 · 思浩的 AI 原理课
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://www.douyin.com/video/7719205237600553701"><img src="../assets/douyin/language.webp" width="100%" alt="第一课，怎么预测下一个词"></a>
       <p><strong><a href="https://www.douyin.com/video/7719205237600553701">AI 是怎么思考的？</a></strong><br>3 分 11 秒</p>
-      打出「祝你生日」，输入法为什么推荐「快乐」？我把相邻的词两两配对，做了一张表，让计算机查着表往下写。
+      从输入法补全「祝你生日快乐」切入，用相邻词的出现频率演示早期语言模型如何预测下一个词。
     </td>
     <td width="50%" valign="top">
       <a href="https://www.douyin.com/video/7719549190217509094"><img src="../assets/douyin/diffusion.webp" width="100%" alt="第二课，怎么从一张雪花图画出橘猫"></a>
       <p><strong><a href="https://www.douyin.com/video/7719549190217509094">画猫还是狗，哪一步定的？</a></strong><br>3 分 46 秒</p>
-      同一张雪花图，一边画猫，一边画狗。把两次去噪的过程并排放，看看提示词在哪一步起作用。
+      用同一张噪声图生成猫和狗，并排展示两组去噪过程，解释文本提示如何影响生成方向。
     </td>
   </tr>
 </table>
 
-第二课的原标题在问「为什么从雪花图开始」。缩到抖音双列里一看，标题和封面说重了。我把「雪花图」留给封面，标题改问片子里那只猫和那只狗。
+**封面与标题的分工**
 
-## 创意短片
+第二课最初的标题和封面都在解释为什么从雪花图开始。在抖音双列预览中，两处信息重复。定稿保留了封面上的「雪花图变橘猫」，标题改为「画猫还是狗，哪一步定的？」，引出片中两组画面的对比。
+
+## 短片策划与分镜
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://www.douyin.com/video/7719415293118821306"><img src="../assets/douyin/dice.webp" width="100%" alt="让 ChatGPT 听声猜点数"></a>
       <p><strong><a href="https://www.douyin.com/video/7719415293118821306">让 ChatGPT 猜骰子</a></strong></p>
-      我摇了一颗骰子，让 ChatGPT 看动作、听声音，猜最后几点朝上。答案留到开盖那一刻。
+      以猜点数为悬念，按摇动、判断和开盖揭晓的顺序组织镜头，用骰子碰撞声控制剪辑节奏。
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.douyin.com/video/7719831623198551161"><img src="../assets/douyin/xiaomi.webp" width="100%" alt="送句号回家，小米产品概念短片"></a>
+      <a href="https://www.douyin.com/video/7719831623198551161"><img src="../assets/douyin/xiaomi-home.webp" width="100%" alt="送句号回家，小米产品概念短片"></a>
       <p><strong><a href="https://www.douyin.com/video/7719831623198551161">送句号回家</a></strong></p>
-      用小米产品做的一支个人概念短片。消息末尾的句号跳出手机，经过表盘和车轮，最后点亮了家里的灯。
+      以小米产品为题的个人概念片。用一条消息末尾的句号串联手机、表盘、车轮和家中的灯光。
     </td>
   </tr>
 </table>
 
-[如果我加入 OpenAI](https://www.douyin.com/video/7719566837575309809) · 49 秒
-
-## 校园图文
-
-[**大学生的求职日记**](https://www.douyin.com/note/7283115395135982909) · 18 张图 · 2023 年 9 月
-
-「生活仍要继续，加油！！！」是我当时配的文案。2026 年 12 月 16 日，作品页显示 1.8 万赞。
+其他短片　[如果我加入 OpenAI](https://www.douyin.com/video/7719566837575309809) · 49 秒
 
 ---
 
-[回到作品集](../README.md)　·　[在抖音看更多作品](https://www.douyin.com/user/MS4wLjABAAAAtgrdpc-nPZw8nZY5XBCQUh7gTYRNqhPXNjMe0EVcWGjXeVIVBG2l1HmgnjAt8mWn)
+[回到作品集](../README.md)　·　[抖音账号主页](https://www.douyin.com/user/MS4wLjABAAAAtgrdpc-nPZw8nZY5XBCQUh7gTYRNqhPXNjMe0EVcWGjXeVIVBG2l1HmgnjAt8mWn)

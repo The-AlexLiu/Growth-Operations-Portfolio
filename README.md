@@ -1,47 +1,62 @@
-# 增长运营作品集
+# Alex Liu · 海外增长运营作品集
 
-[← 主页](https://github.com/The-AlexLiu) · [产品](#独立产品) · [抖音](#抖音创作) · [投放](#广告投放) · [工具](#运营工具) · [存档](#项目存档)
+目前负责品牌独立站增长，曾从事平台用户增长与海外广告投放。主要工作包括渠道预算分配、广告素材测试和转化分析。
 
-## 独立产品
+[代表项目](#产品增长) · [广告投放](#广告投放) · [数据工具](#数据与运营工具) · [内容作品](#内容策划与制作)
 
-**[AimCodes](case-studies/aimcodes.md) · 月新增用户超过 1 万** · [试用](https://aimcodes.com/zh-cn/)
+## 产品增长
 
-给《无畏契约》玩家做的准星工具。玩家能在不同地图上试颜色，选好后直接复制代码。
+**[AimCodes · 多语种游戏工具站](case-studies/aimcodes.md)**　月新增用户超过 1 万
 
-**[PickNewAI](case-studies/picknewai.md) · GMV 超过人民币 1 万元** · [访问](https://picknewai.com/)
+负责产品设计和五个语种的 SEO。根据日本市场已有的搜索点击增加日语版，让玩家在同一页完成准星预览、换色和复制。[访问网站](https://aimcodes.com/zh-cn/)
 
-同样是买 ChatGPT Pro，续费和到期恢复对应不同的商品。我把账号状态写进按钮，分别记录点击。
+**[PickNewAI · 订阅导购站](case-studies/picknewai.md)**　GMV 超过人民币 1 万元
 
-**[SignalCV](https://github.com/The-AlexLiu/SignalCV-Resume-Evidence-Optimizer) · 项目经理简历工具**
-
-对照岗位要求，找出简历里缺少实例的地方。免费报告和 5 美元加急包用来测试求职者的付费意愿。
-
-## 抖音创作
-
-[抖音 @思浩](https://www.douyin.com/user/MS4wLjABAAAAtgrdpc-nPZw8nZY5XBCQUh7gTYRNqhPXNjMe0EVcWGjXeVIVBG2l1HmgnjAt8mWn) · [封面与创作笔记](case-studies/douyin.md)
-
-- **AI 原理课**　[输入法怎么猜下一个词](https://www.douyin.com/video/7719205237600553701) · [同一张雪花图，怎么画出猫或狗](https://www.douyin.com/video/7719549190217509094)
-- **创意短片**　[ChatGPT 猜骰子](https://www.douyin.com/video/7719415293118821306) · [送句号回家](https://www.douyin.com/video/7719831623198551161) · [如果我加入 OpenAI](https://www.douyin.com/video/7719566837575309809)
-- **校园图文**　[大学生的求职日记](https://www.douyin.com/note/7283115395135982909)
+负责订阅选购流程与跨站点击追踪。将「未到期续费」与「已过期恢复」分开，按商品和按钮位置区分流量来源。[访问网站](https://picknewai.com/)
 
 ## 广告投放
 
-- [增长实验框架](https://github.com/The-AlexLiu/Growth-Experiment-Framework)　新品测试前，先写下什么结果值得加码、复测或暂停。
-- [Google Ads 账户结构](https://github.com/The-AlexLiu/Google-Ads-Account-Structure-Playbook)　搜索、购物、PMax 和 Demand Gen 各自负责什么？
-- [Meta Ads 账户结构](https://github.com/The-AlexLiu/Meta-Ads-Account-Structure-Playbook)　新品测试和稳定放量，什么时候该拆开预算？
-- [短视频素材评分](https://github.com/The-AlexLiu/Creative-Content-Scoring-System)　把开场、卖点、证据和行动引导分开评，方便指出哪一段要改。
-- [落地页诊断](https://github.com/The-AlexLiu/Landing-Page-Diagnosis-Playbook)　广告里承诺的优惠，点进来第一屏能找到吗？
-- [素材衰退判断](https://github.com/The-AlexLiu/Creative-Fatigue-Management-Playbook)　看花费是否过度集中在几条老素材上，判断何时补新素材。
+### 账户策略与增长实验
 
-## 运营工具
+- [Google Ads 账户结构](https://github.com/The-AlexLiu/Google-Ads-Account-Structure-Playbook)　划分搜索、购物、PMax 与 Demand Gen 的投放目标和适用阶段。
+- [Meta Ads 账户结构](https://github.com/The-AlexLiu/Meta-Ads-Account-Structure-Playbook)　规划素材测试、主力放量与再营销的预算分配。
+- [增长实验框架](https://github.com/The-AlexLiu/Growth-Experiment-Framework)　明确实验假设和验证指标，设定扩大投入、复测或暂停的条件。
 
-- [Growth Data Reader](https://github.com/The-AlexLiu/Growth-Data-Reader-Skill)　只读查询 GA4、Search Console 和 Google Ads。[下载安装包](https://github.com/The-AlexLiu/Growth-Data-Reader-Skill/releases/latest)
-- [ContentRadar](https://github.com/The-AlexLiu/ContentRadar)　按关键词整理公开帖子和评论，找读者反复提到的问题。
-- [AimCodes 素材渲染器](https://github.com/The-AlexLiu/AimCodes-Social-Creative-Renderer)　用站内准星数据批量导出多语种短视频和封面。
-- [小红书内容工具](https://github.com/The-AlexLiu/AI-XiaoHongShu-Operation-System)　把影视资讯里的片名、日期和海报整理成封面与文案。
-- [Job Launcher](https://github.com/The-AlexLiu/Job-Launcher)　在桌面端筛选职位，记录联系进度和待跟进事项。
+### 素材与落地页
 
-## 项目存档
+- [短视频素材评分](https://github.com/The-AlexLiu/Creative-Content-Scoring-System)　按开场、卖点、证据和行动引导定位需要修改的片段。
+- [素材衰退分析](https://github.com/The-AlexLiu/Creative-Fatigue-Management-Playbook)　结合投放时长、头部素材的成交占比和近期表现，判断何时补充新素材。
+- [落地页诊断](https://github.com/The-AlexLiu/Landing-Page-Diagnosis-Playbook)　对照广告承诺、首屏信息和购买路径，排查影响转化的环节。
 
-- [PickAiHub · 模型接入工具](case-studies/pickaihub.md)　从查找模型到完成第一次调用，保留当时的界面和[源代码](https://github.com/The-AlexLiu/pickaihub)。
-- [DownVideo · 双语下载工具](case-studies/downvideo.md)　网站已暂停服务。案例记录了链接解析、保存失败和重试时的交互设计。
+## 数据与运营工具
+
+**[Growth Data Reader](https://github.com/The-AlexLiu/Growth-Data-Reader-Skill)**
+
+在飞书 Aily、WorkBuddy 或 GPTs 中只读查询广告和网站数据。通过 Google Ads 看渠道花费，通过 Search Console 看自然搜索，再用 GA4 分析访问后的行为。
+
+**[AimCodes 素材渲染器](https://github.com/The-AlexLiu/AimCodes-Social-Creative-Renderer)**
+
+复用产品里的准星数据和多语种文案，按不同平台的画面尺寸与字幕安全区批量生成短视频和封面。
+
+## 内容策划与制作
+
+[抖音 · 思浩](https://www.douyin.com/user/MS4wLjABAAAAtgrdpc-nPZw8nZY5XBCQUh7gTYRNqhPXNjMe0EVcWGjXeVIVBG2l1HmgnjAt8mWn) · [作品与策划说明](case-studies/douyin.md)
+
+- **科普动画**　[早期语言模型如何预测下一个词](https://www.douyin.com/video/7719205237600553701) · [扩散模型如何生成图像](https://www.douyin.com/video/7719549190217509094)
+- **创意短片**　[送句号回家](https://www.douyin.com/video/7719831623198551161) · [ChatGPT 猜骰子](https://www.douyin.com/video/7719415293118821306) · [如果我加入 OpenAI](https://www.douyin.com/video/7719566837575309809)
+
+<details>
+<summary><strong>其他工具、安装包与历史项目</strong></summary>
+
+- [ContentRadar](https://github.com/The-AlexLiu/ContentRadar)　按关键词整理公开帖子和评论，提取高频需求与选题线索。
+- [小红书内容工具](https://github.com/The-AlexLiu/AI-XiaoHongShu-Operation-System)　以影视资讯为例，将片名、日期和海报整理成封面及文案。
+- [Job Launcher](https://github.com/The-AlexLiu/Job-Launcher)　桌面端职位筛选、联系进度记录与跟进提醒。
+- [Growth Data Reader 安装包](https://github.com/The-AlexLiu/Growth-Data-Reader-Skill/releases/latest)
+- [PickAiHub · 模型接入工具](case-studies/pickaihub.md)　模型目录、供应商申请指引与首次调用流程。[历史版本代码](https://github.com/The-AlexLiu/pickaihub)
+- [DownVideo · 双语下载工具](case-studies/downvideo.md)　链接解析、下载状态与异常恢复设计。网站暂时下线。
+
+</details>
+
+---
+
+[Alex Liu 的 GitHub 主页](https://github.com/The-AlexLiu)

@@ -1,33 +1,37 @@
-[← 作品集目录](../README.md)　/　独立产品
+[← 作品集目录](../README.md)　/　产品增长
 
-# PickNewAI · 给续费和到期恢复各留一个入口
+# PickNewAI · 订阅导购页与跨站转化分析
 
-**GMV 超过人民币 1 万元**　·　[打开选购页](https://picknewai.com/)　·　[查看 Pro 指南](https://picknewai.com/chatgpt-pro/)
+**GMV 超过人民币 1 万元**　·　[选购页](https://picknewai.com/)　·　[Pro 指南](https://picknewai.com/chatgpt-pro/)
 
-同样想买 ChatGPT Pro 10X，有人订阅还剩几天，有人已经过期。如果按钮只写「购买 Pro」，两个人点进去才知道自己该选哪个商品。
+PickNewAI 为中文用户提供 ChatGPT 订阅方案比较和选购指引。我负责页面结构、商品入口、移动端体验、中文 SEO 和跨站点击追踪。
 
-我把两个按钮并排放在同一张卡片里，分别写上「未到期续费」和「已过期恢复」。用户只要知道自己的订阅状态，就能选到对应的入口。
+## 按订阅状态区分购买入口
+
+以 Pro 10X 为例，订阅仍然有效和已经到期的用户需要前往不同的商品页。统一的「购买 Pro」按钮把判断留到了下一页，用户需要打开商品详情才能核对条件。
+
+我把「未到期续费」和「已过期恢复」两个按钮放在同一张商品卡片里，让用户在离开选购页之前就能选定对应的商品。
 
 ![PickNewAI 选购区，Pro 10X 卡片提供续费和恢复两种选择。截图于 2026 年 10 月 8 日](../assets/picknewai/product-selection.png)
 
 *2026 年 10 月的页面截图。商品价格和条件以实际商品页为准。*
 
-## 三个页面分别回答什么
+## 根据搜索需求组织页面
 
-- [首页](https://picknewai.com/)把 Plus 和 Pro 放在一起，方便还没选定方案的人比较。
-- [Plus 说明](https://picknewai.com/chatgpt-plus-recharge/)给已经决定买 Plus 的人看，先讲订阅条件和购买步骤。
-- [Pro 指南](https://picknewai.com/chatgpt-pro/)比较 5X 和 10X，再根据现有订阅状态分到不同商品页。
+- [首页](https://picknewai.com/)集中展示 Plus 和 Pro，供尚未确定套餐的用户比较。
+- [Plus 说明页](https://picknewai.com/chatgpt-plus-recharge/)列明订阅条件、操作流程和常见问题。
+- [Pro 指南](https://picknewai.com/chatgpt-pro/)比较 5X 和 10X，并按当前订阅状态提供对应入口。
 
-选购页在 picknewai.com，页面使用 PickAIHub 品牌。点击商品后会跳到 pickaihub.com，由商城处理订单和支付。
+选购页位于 picknewai.com，页面使用 PickAIHub 品牌。点击商品后跳转到 pickaihub.com，由商城处理订单和支付。
 
-## 一个容易看错的事件
+## 商品点击与成交归因
 
-我把商品链接上的点击事件命名为 `checkout_click`。这个名字容易让人以为用户已经进入结账，实际上它只记录从选购页点去商城的那一下。
+同一商品在首页首屏和方案卡片中都有入口。为了区分两处流量，我用 `utm_campaign` 标记商品和购买场景，用 `utm_content` 标记按钮位置。
 
-同一件商品在首页首屏和下面的方案卡片里都能点到。我用 `utm_campaign` 区分商品和购买场景，用 `utm_content` 区分按钮位置。要算某个按钮带来的成交，还要对上商城的订单。项目的 GMV 也不能直接归给某一个入口。
+站内事件 `checkout_click` 只记录用户点击商品链接、准备前往商城的动作。要判断某个按钮带来了多少成交，还需要将跨站来源与商城订单匹配。项目 GMV 不能直接归因到某一个按钮。
 
 <details>
-<summary>查看当时的桌面首页、手机首页和 Pro 指南</summary>
+<summary>桌面首页、移动端首页及 Pro 指南截图</summary>
 
 ![桌面首页，2026 年 10 月](../assets/picknewai/home-desktop.png)
 
@@ -39,4 +43,4 @@
 
 ---
 
-[回到作品集](../README.md)　·　[看落地页诊断笔记](https://github.com/The-AlexLiu/Landing-Page-Diagnosis-Playbook)
+[回到作品集](../README.md)　·　[落地页诊断方法](https://github.com/The-AlexLiu/Landing-Page-Diagnosis-Playbook)
