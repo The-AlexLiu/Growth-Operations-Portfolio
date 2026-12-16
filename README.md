@@ -1,18 +1,22 @@
-# Alex Liu · 海外增长运营作品集
+# 海外增长运营作品集
+
+[Alex Liu](https://github.com/The-AlexLiu)　·　[**网页版作品集**](https://the-alexliu.github.io/The-AlexLiu/)
 
 目前负责品牌独立站增长，曾从事平台用户增长与海外广告投放。主要工作包括渠道预算分配、广告素材测试和转化分析。
 
-[**网页版作品集**](https://the-alexliu.github.io/The-AlexLiu/) · [代表项目](#产品增长) · [广告投放](#广告投放) · [数据工具](#数据与运营工具) · [内容作品](#内容策划与制作)
+[代表项目](#产品增长) · [广告投放](#广告投放) · [数据工具](#数据与运营工具) · [抖音](#内容策划与制作)
 
 ## 产品增长
 
-**[AimCodes · 多语种游戏工具站](case-studies/aimcodes.md)**　月新增用户超过 1 万
+**[AimCodes · 多语种游戏工具站](case-studies/aimcodes.md)** · [网站](https://aimcodes.com/zh-cn/)<br>
+**月新增用户超过 1 万**
 
-负责产品设计和五个语种的 SEO。根据日本市场已有的搜索点击增加日语版，让玩家在同一页完成准星预览、换色和复制。[访问网站](https://aimcodes.com/zh-cn/)
+负责产品设计和五个语种的 SEO。根据日本市场已有的搜索点击增加日语版，让玩家在同一页完成准星预览、换色和复制。
 
-**[PickNewAI · 订阅导购站](case-studies/picknewai.md)**　GMV 超过人民币 1 万元
+**[PickNewAI · 订阅导购站](case-studies/picknewai.md)** · [网站](https://picknewai.com/)<br>
+**GMV 超过人民币 1 万元**
 
-负责订阅选购流程与跨站点击追踪。将「未到期续费」与「已过期恢复」分开，按商品和按钮位置区分流量来源。[访问网站](https://picknewai.com/)
+负责订阅选购流程与跨站点击追踪。将「未到期续费」与「已过期恢复」分开，按商品和按钮位置区分流量来源。
 
 ## 广告投放
 
